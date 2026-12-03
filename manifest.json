@@ -1,0 +1,88 @@
+{
+  "rayane_portrait": {
+    "file": "sprites/rayane_portrait.png",
+    "width": 317,
+    "height": 427
+  },
+  "rayane_fly_4": {
+    "file": "sprites/rayane_fly_4.png",
+    "width": 193,
+    "height": 275
+  },
+  "rayane_fly_3": {
+    "file": "sprites/rayane_fly_3.png",
+    "width": 203,
+    "height": 269
+  },
+  "rayane_fly_2": {
+    "file": "sprites/rayane_fly_2.png",
+    "width": 212,
+    "height": 276
+  },
+  "rayane_fly_1": {
+    "file": "sprites/rayane_fly_1.png",
+    "width": 214,
+    "height": 263
+  },
+  "rayane_fly_8": {
+    "file": "sprites/rayane_fly_8.png",
+    "width": 232,
+    "height": 278
+  },
+  "rayane_fly_6": {
+    "file": "sprites/rayane_fly_6.png",
+    "width": 220,
+    "height": 277
+  },
+  "rayane_fly_7": {
+    "file": "sprites/rayane_fly_7.png",
+    "width": 225,
+    "height": 278
+  },
+  "rayane_fly_5": {
+    "file": "sprites/rayane_fly_5.png",
+    "width": 226,
+    "height": 268
+  },
+  "rayane_fall": {
+    "file": "sprites/rayane_fall.png",
+    "width": 277,
+    "height": 314
+  },
+  "rayane_dead": {
+    "file": "sprites/rayane_dead.png",
+    "width": 255,
+    "height": 243
+  },
+  "ui_game_over": {
+    "file": "sprites/ui_game_over.png",
+    "width": 275,
+    "height": 202
+  },
+  "item_coin": {
+    "file": "sprites/item_coin.png",
+    "width": 151,
+    "height": 166
+  },
+  "item_feather": {
+    "file": "sprites/item_feather.png",
+    "width": 122,
+    "height": 161
+  },
+  "pipe_bottom": {
+    "file": "decor/pipe_bottom.png",
+    "width": 939,
+    "height": 1536
+  },
+  "pipe_top": {
+    "file": "decor/pipe_top.png",
+    "width": 939,
+    "height": 1536,
+    "note": "pipe_bottom flipped vertically"
+  },
+  "background_bay": {
+    "file": "decor/background_bay.png",
+    "width": 1672,
+    "height": 941
+  }
+}
